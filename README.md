@@ -4,7 +4,7 @@ Course project for Machine Learning for Public Policy (PPHA 30545) at the Univer
 
 **Question:** A tax authority can raise revenue by auditing more firms or by auditing the right ones. How well can a linear probability model (LPM) and k-nearest neighbors (KNN) predict which audited firms evaded taxes, and what goes wrong if such a model is used to choose future audits?
 
-**Data:** 776 firms that the government of India suspected of tax evasion and the Comptroller and Auditor General of India then audited (775 after dropping one missing value), with ten predictors: spending discrepancies, revenue, sector risk and several computed risk scores.
+**Data:** 776 firms that the government of India suspected of tax evasion and the Comptroller and Auditor General of India then audited (775 after dropping one missing value), with ten predictors: spending discrepancies, revenue, sector risk and several computed risk scores. The data are the course's version of the UCI [Audit Data](https://doi.org/10.24432/C5930Q) (Hooda, 2018; CC BY 4.0).
 
 **Approach:**
 1. 50/50 train/validation split
@@ -31,4 +31,4 @@ The full analysis is in [`Tax_Evasion_Audit_Targeting.ipynb`](Tax_Evasion_Audit_
 
 ## Running it
 
-The data file is not included in this repo. To re-run the notebook, place `Data-Audit.csv` in a `data/` folder next to the notebook. You'll need Python with pandas, numpy, matplotlib, statsmodels and scikit-learn.
+The data are in `data/Data-Audit.csv`. You'll need Python with pandas, numpy, matplotlib, statsmodels and scikit-learn.
